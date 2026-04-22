@@ -1,0 +1,44 @@
+body {
+    margin     : 0;
+    background : #eee;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+}
+
+.mansory {
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    /* max-width: 500px; */
+    align-items: center;
+}
+.mansory__list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.item {
+  /* break-inside: avoid; */
+  /* margin-bottom: 16px; */
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+.item img {
+  width: 120px;
+  height: 100%;
+  object-fit: cover;
+}
+.small { height: 150px; }
+.medium { height: 180px; }
+.tall { height: 200px; }
+.big { height: 270px;
+    
+ }
+
+
